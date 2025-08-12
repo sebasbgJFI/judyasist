@@ -1,0 +1,20 @@
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Configuración local
+.env
+.vscode/
+.idea/
+
+# Archivos de compilación
+dist/
+build/
+
+# Entornos virtuales
+venv/
